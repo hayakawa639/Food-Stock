@@ -35,12 +35,9 @@ Vercelでのデプロイ後に公開URLを掲載予定です。
 
 ## 設計ドキュメント
 
-- 要件定義・基本設計・詳細設計（Googleスプレッドシート）：URL掲載予定
-  <!-- [要件定義・基本設計・詳細設計](スプレッドシートの共有URL) -->
-- [ワイヤーフレーム](docs/wireframe.png)
-- [ER図](docs/er-diagram.png)
-- [ワークフロー図](docs/workflow.png)
-- [設計ドキュメント一覧](docs/)
+[要件定義・基本設計・詳細設計（Googleスプレッドシート）](https://docs.google.com/spreadsheets/d/1uJiYjw8roAV_W5tBIXRxSoRKDMBXi1gazRAV6q7rVBM/edit?usp=sharing)
+
+詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています。（[こちらからアクセス](./docs)）
 
 ## 機能一覧（実装予定）
 
