@@ -22,20 +22,16 @@ Vercelでのデプロイ後に公開URLを掲載予定です。
 
 ## 使用技術
 
-以下は現在の設計に基づく使用予定の技術です。
-
-| 分類 | 技術 |
-| --- | --- |
-| フロントエンド | Next.js（App Router）、React、TypeScript |
-| UI・スタイリング | Tailwind CSS、shadcn/ui |
-| バックエンド | Next.js Route Handlers |
-| データベース | Supabase（PostgreSQL） |
-| ユーザー認証 | Supabase Auth |
-| アクセス制御 | Supabase RLS（Row Level Security） |
-| デプロイ | Vercel |
-| バージョン管理 | Git、GitHub |
-| テスト・デバッグ | Chrome DevTools |
-| CI/CD（導入予定） | GitHub Actions、ESLint |
+ - フロントエンドNext.js（App Router）、React、TypeScript
+ - UI・スタイリングTailwind CSS、shadcn/ui
+ - バックエンド Next.js Route Handlers
+ - データベース Supabase（PostgreSQL）
+ - ユーザー認証 Supabase Auth
+ - アクセス制御 Supabase RLS（Row Level Security）
+ - デプロイ Vercel
+ - バージョン管理 Git、GitHub 
+ - テスト・デバッグ Chrome DevTools 
+ - CI/CD（導入予定） GitHub Actions、ESLint 
 
 ## 設計ドキュメント
 
