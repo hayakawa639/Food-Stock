@@ -16,7 +16,7 @@ Food Stockは、Next.jsとSupabaseを用いて開発する食材・献立管理W
 
 現在はワイヤーフレームによる画面設計イメージです。実装完了後、実際のメイン画面のスクリーンショットに差し替える予定です。
 
-![Food Stockのワイヤーフレーム](docs/wireframe.png)
+![Food Stockのワイヤーフレーム](docs/アプリメインページ画像.png)
 
 <!-- 実装後に画像を docs/main-page.png に保存し、上の画像リンクを差し替える -->
 
